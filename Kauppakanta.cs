@@ -1,5 +1,7 @@
-using System.Security.Cryptography.X509Certificates;
+
 using Microsoft.Data.Sqlite;
+
+public record Asiakas(int Id, string Nimi);
 
 class Kauppakanta
 {
